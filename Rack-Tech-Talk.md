@@ -29,6 +29,9 @@
 1. You can view current middleware with `bundle exec rake middleware`
 2. Rails has a default set of middleware that is loaded into the application (https://github.com/rails/rails/blob/c861decd44198f8d7d774ee6a74194d1ac1a5a13/railties/lib/rails/application/default_middleware_stack.rb#L12)
 3. 3rd party gems can inject middleware into the Rails request -> response cycle (Warden, OmniAuth do this)
+https://github.com/arunagw/omniauth-twitter/blob/master/lib/omniauth/strategies/twitter.rb
+https://github.com/omniauth/omniauth/blob/598bc62d96543f9649cdd7ed044c9318daf857f5/lib/omniauth/strategy.rb#L175
+
 4. You can add your own custom middleware via the `config` interface in `application.rb` (or `environments/*`)
 
 # Adding a custom Rack middleware to Rails
