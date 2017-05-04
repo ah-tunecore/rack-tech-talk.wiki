@@ -27,7 +27,7 @@
 
 # How does Rails use Rack Middleware?
 1. You can view current middleware with `bundle exec rake middleware`
-2. Rails has a default set of middleware that is loaded into the application
+2. Rails has a default set of middleware that is loaded into the application (https://github.com/rails/rails/blob/c861decd44198f8d7d774ee6a74194d1ac1a5a13/railties/lib/rails/application/default_middleware_stack.rb#L12)
 3. 3rd party gems can inject middleware into the Rails request -> response cycle (Warden, OmniAuth do this)
 4. You can add your own custom middleware via the `config` interface in `application.rb` (or `environments/*`)
 
@@ -46,7 +46,6 @@
 1. Authentication header handling for internal API (See example code)
 2. Injecting custom params into the params hash
 3. Adding custom text into your response body
-
 
 
 # Anatomy of the Rails boot process
