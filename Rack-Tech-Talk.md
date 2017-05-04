@@ -8,7 +8,7 @@
 
 1. Install rack (`gem install rack`)
 2. Put a config.ru file in a directory
-3. Call `run` on an object that responds to the `call`
+3. Call `run` on an object that responds to the `call(env)`
 4. Return a structure of: `[HTTP_STATUS, {headers}, [response_body]]` (headers and body must respond to `each(&block)`)
 5. Start the server with `rackup`
 
