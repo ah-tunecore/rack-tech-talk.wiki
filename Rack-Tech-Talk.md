@@ -1,6 +1,6 @@
 # What is Rack?
 
-1. Ruby web server interface
+1. Ruby web server interface (http://rack.github.io/)
 2. Wrapper for the NET::Http ruby library (https://ruby-doc.org/stdlib-2.4.1/libdoc/net/http/rdoc/Net/HTTP.html)
 3. A set of convention for implementing a web server with minimal setup
 
