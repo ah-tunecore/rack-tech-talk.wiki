@@ -31,6 +31,23 @@
 3. 3rd party gems can inject middleware into the Rails request -> response cycle (Warden, OmniAuth do this)
 4. You can add your own custom middleware via the `config` interface in `application.rb` (or `environments/*`)
 
+# Adding a custom Rack middleware to Rails
+
+1. in your `application.rb` or `environments/*` you can call:
+    1. `config.middleware.use "MiddlewareClass"`
+    2. OR
+    3. `config.middleware.insert_before 0, "MiddlewareClass"`
+    4. OR
+    5. `config.middleware.insert_after 0, "MiddlewareClass"`
+    6. See example 
+
+# Some real life use cases for Rack
+
+1. Authentication header handling for internal API (See example code)
+2. Injecting custom params into the params hash
+3. Adding custom text into your response body
+
+
 
 # Anatomy of the Rails boot process
 
@@ -41,20 +58,6 @@
 5. Rails.application.initialize!
 6. run Rails.application
 
-# Some real life use cases for Rack
-
-1. Authentication header handling for internal API
-2. Injecting custom params into the params hash
-3. Adding custom text into your response body
-
-# Adding a custom Rack middleware to Rails
-
-
-
-# Links
+# For Fun
 Rack code that executes when you run `rails server`:
 https://github.com/rails/rails/blob/3fc489fff9f203e9937b06aec949042af0d45c29/railties/lib/rails/commands/server/server_command.rb#L124
-
-
-/Users/ahtunecore/.rbenv/versions/2.2.6/lib/ruby/gems/2.2.0/gems/rack-2.0.1/lib/rack/builder.rb
-/Users/ahtunecore/.rbenv/versions/2.2.6/lib/ruby/gems/2.2.0/gems/rack-2.0.1/lib/rack/server.rb
